@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main()
 {
-    int a=5,b=a,fact=1;
+    int a=10,b=a,fact=1;
     while(a>0)
     {
         fact=fact*a;
